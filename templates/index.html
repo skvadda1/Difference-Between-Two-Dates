@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<head>
+    <title>Difference Between Two Dates Calculator</title>
+    <link href="\static\style.css" rel="stylesheet">
+</head>
+<body>
+    <h1>Calculate the Difference Between Two Dates!</h1>
+    <form action="/calculate" method="POST">
+        <label for="birth_year">Enter the Dates: (YYYY-MM-DD)</label><br>
+        <input type="text" id="Date_1" name="Date_1" required><br>
+        <input type="text" id="Date_2" name="Date_2" required><br>
+        <button type="submit">Calculate Difference</button>
+    </form>
+
+    {% if difference is not none %}
+        <h2>The difference between the two dates is: {{ Difference }}</h2>
+    {% endif %}
+
+    {% if error is not none %}
+        <h2 style="color: red;">{{ error }}</h2>
+    {% endif %}
+</body>
+</html>
